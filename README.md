@@ -52,6 +52,7 @@ Quality Assurance is crucial for delivering high-quality, stable, and secure sof
 - [Cypress](https://www.cypress.io/) – Modern JavaScript-based E2E testing framework.
 - [Playwright](https://playwright.dev/) – Browser automation tool by Microsoft.
 - [Appium](https://appium.io/) – Cross-platform mobile test automation.
+- [Testence](https://github.com/kiselas/testence) – Agent-assisted Playwright testing with deterministic pytest replay and independent API checks.
 
 ## Bug Tracking
 
